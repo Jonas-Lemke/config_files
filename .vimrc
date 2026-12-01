@@ -2,6 +2,9 @@
 " Basic settings
 " =========================
 
+" Set colorscheme
+colorscheme default
+
 " Enable syntax highlighting
 syntax on
 
@@ -20,5 +23,12 @@ set tabstop=4
 " Set auto-indent (>>) to 4 spaces
 set shiftwidth=4
 
-" Set colorscheme
-colorscheme default
+" Highlight search results
+set hlsearch
+
+" Search color 
+highlight Search ctermbg=yellow ctermfg=black guibg=yellow guifg=black
+
+" Clear highlighting after Esc
+nnoremap <silent> <Esc><Esc> :nohlsearch<CR>
+
